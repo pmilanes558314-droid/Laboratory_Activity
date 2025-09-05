@@ -1,0 +1,171 @@
+package milanes;
+import java.util.*;
+
+	public class Lab_Act_Milanes {
+	    public static void main(String[] args) {
+	        Scanner sc = new Scanner(System.in);
+
+	        Stack<Integer> stack = new Stack<>();
+	        Queue<Integer> queue = new LinkedList<>();
+	        LinkedList<Integer> linkedList = new LinkedList<>();
+	        LinkedList<Integer> circularList = new LinkedList<>();
+
+	        while (true) {
+	            System.out.println("\n=== Choose Data Structure ===");
+	            System.out.println("[1] Stack");
+	            System.out.println("[2] Queue");
+	            System.out.println("[3] Linked List");
+	            System.out.println("[4] Circular Linked List");
+	            System.out.println("[0] Exit");
+	            System.out.print("Enter choice: ");
+	            int choice = sc.nextInt();
+
+	            if (choice == 0) {
+	                System.out.println("Thank you!");
+	                break;
+	            }
+
+	            switch (choice) {
+	                case 1:
+	                    while (true) {
+	                        System.out.println("\n--- Stack Operations ---");
+	                        System.out.println("[1] Push (add item)");
+	                        System.out.println("[2] Pop (remove top item)");
+	                        System.out.println("[3] Display (show items)");
+	                        System.out.println("[0] Back");
+	                        System.out.print("Enter choice: ");
+	                        int ch = sc.nextInt();
+
+	                        if (ch == 0) break;
+	                        switch (ch) {
+	                            case 1:
+	                                System.out.print("Enter value: ");
+	                                int val = sc.nextInt();
+	                                stack.push(val);
+	                                System.out.println("Pushed " + val + " into stack.");
+	                                break;
+	                            case 2:
+	                                if (stack.isEmpty())
+	                                    System.out.println("Stack is empty.");
+	                                else
+	                                    System.out.println("Popped: " + stack.pop());
+	                                break;
+	                            case 3:
+	                                if (stack.isEmpty())
+	                                    System.out.println("Stack is empty.");
+	                                else
+	                                    System.out.println("Stack contents (top to bottom): " + stack);
+	                                break;
+	                        }
+	                    }
+	                    break;
+
+	                case 2:
+	                    while (true) {
+	                        System.out.println("\n--- Queue Operations ---");
+	                        System.out.println("[1] Enqueue (add item at end)");
+	                        System.out.println("[2] Dequeue (remove first item)");
+	                        System.out.println("[3] Display");
+	                        System.out.println("[0] Back");
+	                        System.out.print("Enter choice: ");
+	                        int ch = sc.nextInt();
+
+	                        if (ch == 0) break;
+	                        switch (ch) {
+	                            case 1:
+	                                System.out.print("Enter value: ");
+	                                int val = sc.nextInt();
+	                                queue.add(val);
+	                                System.out.println("Enqueued " + val + " into queue.");
+	                                break;
+	                            case 2:
+	                                if (queue.isEmpty())
+	                                    System.out.println("Queue is empty.");
+	                                else
+	                                    System.out.println("Dequeued: " + queue.poll());
+	                                break;
+	                            case 3:
+	                                if (queue.isEmpty())
+	                                    System.out.println("Queue is empty.");
+	                                else
+	                                    System.out.println("Queue contents (front to back): " + queue);
+	                                break;
+	                        }
+	                    }
+	                    break;
+
+	                case 3:
+	                    while (true) {
+	                        System.out.println("\n--- Linked List Operations ---");
+	                        System.out.println("[1] Insert at end");
+	                        System.out.println("[2] Delete at beginning");
+	                        System.out.println("[3] Display");
+	                        System.out.println("[0] Back");
+	                        System.out.print("Enter choice: ");
+	                        int ch = sc.nextInt();
+
+	                        if (ch == 0) break;
+	                        switch (ch) {
+	                            case 1:
+	                                System.out.print("Enter value: ");
+	                                int val = sc.nextInt();
+	                                linkedList.addLast(val); 
+	                                System.out.println("Inserted " + val + " at the end of the list.");
+	                                break;
+	                            case 2:
+	                                if (linkedList.isEmpty())
+	                                    System.out.println("List is empty.");
+	                                else
+	                                    System.out.println("Deleted from beginning: " + linkedList.removeFirst());
+	                                break;
+	                            case 3:
+	                                if (linkedList.isEmpty())
+	                                    System.out.println("List is empty.");
+	                                else
+	                                    System.out.println("Linked List contents: " + linkedList);
+	                                break;
+	                        }
+	                    }
+	                    break;
+
+	                case 4:
+	                    while (true) {
+	                        System.out.println("\n--- Circular Linked List Operations ---");
+	                        System.out.println("[1] Insert");
+	                        System.out.println("[2] Delete (from beginning)");
+	                        System.out.println("[3] Display");
+	                        System.out.println("[0] Back");
+	                        System.out.print("Enter choice: ");
+	                        int ch = sc.nextInt();
+
+	                        if (ch == 0) break;
+	                        switch (ch) {
+	                            case 1:
+	                                System.out.print("Enter value: ");
+	                                int val = sc.nextInt();
+	                                circularList.add(val);
+	                                System.out.println("Inserted " + val + " into circular list.");
+	                                break;
+	                            case 2:
+	                                if (circularList.isEmpty())
+	                                    System.out.println("Circular list is empty.");
+	                                else
+	                                    System.out.println("Deleted: " + circularList.removeFirst());
+	                                break;
+	                            case 3:
+	                                if (circularList.isEmpty())
+	                                    System.out.println("Circular list is empty.");
+	                                else
+	                                    System.out.println("Circular List contents: " + circularList + " -> back to start");
+	                                break;
+	                        }
+	                    }
+	                    break;
+
+	                default:
+	                    System.out.println("Invalid choice!");
+	            }
+	        }
+	        sc.close();
+	    }
+	}
