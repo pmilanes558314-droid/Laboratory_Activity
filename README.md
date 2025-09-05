@@ -2,7 +2,7 @@
 <img width="244" height="350" alt="image" src="https://github.com/user-attachments/assets/24bce555-2c5b-4e21-bbc2-75d5e5870ec2" />
 
 So first, I chose Stack. 
-The program showed the stack menu with choices: Push, Pop, and Display. 
+The program showed the stack menu with choices: Push, Pop, and Display.
 I pushed 10, This means I added the number 10 into the stack.
 Now the stack has: [10]. I pushed 20. I added 20, and since stack adds to the top, it goes above 10.
 Now the stack looks like: [10, 20] (20 is at the top).
